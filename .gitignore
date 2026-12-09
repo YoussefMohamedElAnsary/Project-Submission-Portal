@@ -1,0 +1,21 @@
+# Visual Studio and .NET build output
+.vs/
+**/bin/
+**/obj/
+**/[Pp]ackages/
+!**/[Pp]ackages/build/
+
+# Frontend dependencies and generated output
+**/node_modules/
+**/dist/
+
+# Local environment files
+**/.env
+**/.env.*
+!**/.env.example
+
+# Local logs and editor state
+*.log
+.idea/
+.vscode/
+/.git-backups/
